@@ -333,6 +333,10 @@ dd {
     margin-bottom: 20px;
 }
 
+dd:last-child {
+    margin-bottom: 0px;
+}
+
 footer {
     padding: 20px 40px;
     display: flex;
