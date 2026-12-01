@@ -126,10 +126,11 @@ h2 {
 }
 
 #titulo-sobre {
-    width: 50%;
+    width: 40%;
 }
 
 #texto-sobre {
+    width: 60%;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -181,13 +182,14 @@ h3 {
 #conteudos {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     width: 100%;
     gap: 20px;
+    flex-wrap: wrap;
 }
 
 .conteudo {
-    width: 50%;
+    width: 49%;
     padding: 30px 40px 40px 40px;
     background-color: #FFF9E8;
     border: solid 1px #E4D4A8;
