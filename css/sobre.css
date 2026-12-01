@@ -168,7 +168,7 @@ sup {
 
 #proposito a {
     display:block;
-    width: 26%;
+    width: 19%;
     margin-top: 20px;
     padding: 20px;
     background-color:#0D1B42;
@@ -181,18 +181,6 @@ sup {
 #proposito a:hover {
     background-color: #223A70;
 }
-
-.imgequipe {
-    width: 50%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 16px;
-}
-
-.imgequipe img {
-    border-radius: 16px;
-}
-
 
 footer {
     padding: 20px 40px;
