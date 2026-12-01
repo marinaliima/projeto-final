@@ -68,15 +68,14 @@ h1 {
 #noticias-row {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     width: 100%;
     gap: 20px;
+    flex-wrap: wrap;
 }
 
 .noticia {
-    display: flex;
-    flex-direction: column;
-    width: 40%;
+    width: 32%;
     padding: 20px;
     background-color: #FFF9E8;
     color: #000633;
