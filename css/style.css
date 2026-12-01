@@ -137,7 +137,7 @@ h1 {
     font-size: small;
 }
 
-#disciplina-01 a { 
+#disciplina-01 a {
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
     text-decoration: none;
@@ -209,7 +209,7 @@ h3 {
     background-color: #223A70;
     color: #fef2f0;
     border-radius: 10px;
-    text-decoration: none; 
+    text-decoration: none;
     transition: 500ms;
 }
 
@@ -259,7 +259,7 @@ h3 {
     background-color: #FFF9E8;
     color: #000633;
     border-radius: 20px;
-    line-height: 2;  
+    line-height: 2;
 }
 
 .noticia p {

@@ -7,6 +7,15 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #000633;
+    line-height: 1.5;
+}
+
+h1, h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+img {
+    width: 100%;
 }
 
 header {
@@ -22,11 +31,14 @@ header {
 .logo {
     font-family: 'Times New Roman', Times, serif;
     font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .menu {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
@@ -39,13 +51,135 @@ header {
 
 .menu a:hover {
     color: #455a8b;
-    border-bottom: solid;
-    border-width: 2px;
+    border-bottom: solid 2px;
 }
 
 #sinal {
-    border-bottom: solid;
-    border-width: 2px;
+    border-bottom: solid 2px;
+}
+
+sup {
+    text-transform: uppercase;
+    font-size: 13.5px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    font-weight: 550;
+}
+#quemSomos {
+    background-color: #0D1B42;
+    color: #FFFFFF;
+    padding: 80px;
+}
+
+#quemSomos h1 {
+    color: #FBF0D2;
+    font-size: 45px;
+    line-height: 1.5;
+    width: 60%;
+    margin-bottom: 16px;
+}
+
+#quemSomos p {
+    width: 60%;
+    font-size: 16px;
+}
+
+#objetivo {
+    background-color: #FBF0D2;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+
+}
+
+.texto h1 {
+    font-size:  30px;
+    margin-bottom: 10px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.card {
+    background-color: #FFF9E8;
+    border-radius: 10px;
+    border:  1px solid #E4D4A8;
+    padding: 20px;
+}
+
+#equipe {
+    background-color: #223A70;
+    color: #FBF0D2;
+    padding: 60px;
+}
+
+#equipe h1 {
+    font-size: 30px;
+    margin-bottom: 28px;
+}
+
+#galeria {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.foto {
+    background-color: #FFFFFF;
+    color: #000633;
+    border-radius: 12px;
+    padding: 12px;
+    width: 15%;
+    height: 210px;
+}
+
+.foto img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #E4D4A8;
+    margin-bottom: 12px;
+    aspect-ratio: 1 / 1;
+}
+
+.foto h2 {
+    font-size: 18px;
+}
+
+#proposito {
+    background-color: #FBF0D2;
+    padding: 60px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+}
+
+#proposito h2{
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+#proposito a {
+    display:block;
+    width: 19%;
+    margin-top: 20px;
+    padding: 20px;
+    background-color:#0D1B42;
+    color:#FBF0D2;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 300ms;
+}
+
+#proposito a:hover {
+    background-color: #223A70;
 }
 
 footer {
