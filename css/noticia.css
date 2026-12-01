@@ -1,0 +1,145 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000633;
+    background-color: #FAEFD1;
+}
+
+header {
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #000633;
+    color: #FAEFD1;
+    align-items: center;
+    border-bottom: solid 1px #223A70;
+}
+
+.logo {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #FAEFD1;
+    padding-bottom: 5px;
+    transition: 500ms;
+}
+
+.menu a:hover {
+    color: #455a8b;
+    border-bottom: solid;
+    border-width: 2px;
+}
+
+#Titulo-noticia {
+    background-color: #0D1B42;
+    color: #FAEFD1;
+    padding: 60px 18%;
+}
+
+#categoria {
+    font-size: 12px;
+    color: #E2D5B3;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 45px;
+    padding: 15px 0px;
+}
+
+#autor {
+    font-size: 14px;
+    color: #E2D5B3;
+}
+
+#noticia {
+    background-color: #FAEFD1;
+    color: #000633;
+    padding: 50px 18%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#imagem-notica {
+    width: 100%;
+    background-color: #E2D5B3;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#imagem-notica img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+#texto-noticia {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+#fonte {
+    margin-top: 15px;
+    padding-top: 20px;
+    border-top: solid 1px #E2D5B3;
+    font-size: 14px;
+}
+
+#fonte a {
+    color: #000633;
+    text-decoration: none;
+}
+
+#fonte a:hover {
+    border-bottom: solid 1.5px;
+}
+
+#navegacao-noticia {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+#navegacao-noticia a {
+    color: #000633;
+    text-decoration: none;
+    padding-bottom: 5px;
+    border-bottom: solid 1.5px;
+    transition: 500ms;
+}
+
+#navegacao-noticia a:hover {
+    color: #455a8b;
+}
+
+footer {
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #000633;
+    color: #FAEFD1;
+    align-items: center;
+}
