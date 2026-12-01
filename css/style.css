@@ -52,7 +52,7 @@ header {
     padding: 40px;
     background-color: #0D1B42;
     color: #FBF0D2;
-    height: 100vh;
+    height: 95vh;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -64,7 +64,7 @@ header {
     width: 100%;
 }
 
-#letras-pequenas {
+.letras-pequenas {
     text-transform: uppercase;
     font-size: small;
 }
@@ -137,7 +137,7 @@ h1 {
     font-size: small;
 }
 
-#disciplina-01 a { 
+#disciplina-01 a {
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
     text-decoration: none;
@@ -209,7 +209,7 @@ h3 {
     background-color: #223A70;
     color: #fef2f0;
     border-radius: 10px;
-    text-decoration: none; 
+    text-decoration: none;
     transition: 500ms;
 }
 
@@ -259,7 +259,7 @@ h3 {
     background-color: #FFF9E8;
     color: #000633;
     border-radius: 20px;
-    line-height: 2;  
+    line-height: 2;
 }
 
 .noticia p {
@@ -284,51 +284,57 @@ h3 {
     text-decoration: none;
 }
 
-#acessar-noticias a:hover, #acessar-disciplinas a:hover {
+#acessar-noticias a:hover, #sumario a:hover {
     border-bottom: solid;
     border-width: 1.5px;
 }
 
-#conteudo {
+#sumario {
     background-color: #FBF0D2;
     padding: 100px 40px;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 40px;
+    flex-direction: row;
+    gap: 80px;
 }
+
+#sumario-texto {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    justify-content: center;
+}
+
+#sumario-texto p {
+    margin-bottom: 50px;
+}
+
+#sumario a {
+    color: #000633;
+    text-decoration: none;
+    width: fit-content;
+}
+
 
 #conteudos {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: space-between;
-    width: 100%;
+    width: 50%;
     gap: 20px;
 }
 
-.conteudo {
-    width: 50%;
-    padding: 40px;
-    background-color: #FFF9E8;
-    border: solid 1px #E4D4A8;
-    border-radius: 20px;
-    line-height: 2;
+dt {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
 }
 
-#conteudos article {
-    display: flex;
-    flex-direction: column;
-    transition: 500ms;
+dd {
+    margin-bottom: 20px;
 }
 
-#conteudos article:hover {
-    scale: 1.05;
-}
-
-#acessar-disciplinas a {
-    color: #000633;
-    text-decoration: none;
+dd:last-child {
+    margin-bottom: 0px;
 }
 
 footer {
