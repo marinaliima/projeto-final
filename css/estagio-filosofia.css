@@ -7,6 +7,7 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #000633;
+    background-color: #FBF0D2;
 }
 
 header {
@@ -17,14 +18,6 @@ header {
     background-color: #000633;
     color: #FAEFD1;
     align-items: center;
-}
-
-img {
-    width: 450px;
-    height: 300px;
-    object-fit:cover;
-    border-radius: 12px;
-    margin: 25px 0;
 }
 .logo {
     font-family: 'Times New Roman', Times, serif;
@@ -37,143 +30,178 @@ img {
     gap: 20px;
 }
 
-.menu a {
+.menu a{
     text-decoration: none;
-    color: #FAEFD1;
+    color:#FAEFD1;
     padding-bottom: 5px;
     transition: 500ms;
 }
 
-.menu a:hover {
-    color: #455a8b;
+.menu a:hover{
+    color:#455A8B;
     border-bottom: solid;
-    border-width: 2px;
+    border-radius: 2px;
+
 }
 
 #sinal {
-    border-bottom: solid;
-    border-width: 2px;
+     border-bottom: solid;
+    border-radius: 2px;
+
+}
+
+.introducao {
+    padding: 70px 40 px;
+    background-color: #000633;
+    color:#FBF0D2;
+}
+
+.introducao article {
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.introducao p {
+    line-height: 1.5;
+}
+
+.introducao menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.introducao menu a {
+    padding: 10px 15px;
+    border: #455A8B;
+    border-radius: 10px;
 }
 
 #introducao {
     display: flex;
-    flex: nowrap;
-    justify-content: space-between;
     flex-direction: row;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.pensador {
+    width: 50%;
+}
+
+.pensador img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+#introducao article {
+    line-height: 1.8;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    margin-top: 25px;
+    background-color:#FFF9E8 ;
+    border-radius: 20px;
+    gap: 30px;
+}
+
+
+.card h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.card h4 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+    color:#FAEFD1;
+}
+
+.card b {
+    color:#223A70;
+     color: #FAEFD1;
+}
+
+.numero {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    color:#A58A50;
+}
+
+.final {
+    background-color:#0D1B42;
+    color:#FBF0D2;
+    padding: 40px;
+    text-align: center;
+    border-radius: 20px;
+    margin-top: 50px;
+}
+
+.final p {
+    line-height: 1.8;
+}
+
+footer {
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #000633;
+    color: #FAEFD1;
+    align-items: flex-start;
+}
+
+footer .menu a {
+color:#FAEFD1;
+}
+
+header {
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.introducao h1{
+    font-size: 40px;
+}
+
+#itroducao {
+    flex-direction: column;
+}
+
+.card section {
+    background-color: #223A70;
+    color: #FBF0D2;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
     
 }
 
-footer {
-    padding: 20px 40px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 20px;
-    background-color: #000633;
-    color: #FAEFD1;
-    align-items: flex-start;
-}
-.conteudo {
-    background-color: #ffffff;
-    padding: 30px;
-    margin: 30px 0;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-}
-
-.conteudo h2, h3 {
-    color: #14264b;
-    font-size: 19px;
-    margin-top: 15px;
-    margin-bottom: 8px 20px;
-    padding-left: 10px;
-    font-size: 25px;
-}
-
-
-.conteudo p {
-    color: #505b70;
-    font-size: 16px;
-    line-height: 1.6;
-}
-
-.conteudo hr {
-    border: none;
-    border-top: 1px solid #dce1eb;
-    margin: 20px 0;
-}
-#introducao {
-    background-color: #223A70;
+.card p {
     color: #FBF0D2;
-    padding: 100px 40px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 40px;
-}
-
-
-#introducao-row {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 100%;
-    gap: 20px;
-}
-
-
-.noticia {
-    display: flex;
-    flex-direction: column;
-    width: 40%;
-    padding: 20px;
-    background-color: #FFF9E8;
-    color: #000633;
-    border-radius: 20px;
-    line-height: 2;  
-}
-
-
-.noticia p {
-    margin-bottom: 20px;
-}
-
-
-.noticia a {
-    padding: 10px 15px;
-    background-color: #0D1B42;
-    color: #FBF0D2;
-    border-radius: 10px;
-    text-decoration: none;
-    transition: 500ms;
-}
-
-
-.noticia a:hover {
-    scale: 1.05;
-}
-
-
-#acessar-introducao a {
-    color: #FBF0D2;
-    text-decoration: none;
-}
-
-
-#acessar-introducao a:hover, #acessar-disciplinas a:hover {
-    border-bottom: solid;
-    border-width: 1.5px;
-}
-
-
-footer {
-    padding: 20px 40px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 20px;
-    background-color: #000633;
-    color: #FAEFD1;
-    align-items: flex-start;
 }
