@@ -107,66 +107,13 @@ h1 {
     text-decoration: none;
 }
 
-#disciplinas-inicio {
-    width: 80%;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    line-height: 2;
-}
-
-#disciplina-01 {
-    background-color: #FFF9E8;
-    padding: 40px;
-    border-radius: 20px;
-    color: #000633;
-    margin-right: 80px;
-}
-
-#disciplina-02 {
-    background-color: #223A70;
-    padding: 40px;
-    border-radius: 20px;
-    color: #FFF9E8;
-    margin-left: 80px;
-}
-
-#pequeno {
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    font-size: small;
-}
-
-#disciplina-01 a { 
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 40px;
-    text-decoration: none;
-    color: #000633;
-    font-weight: bold;
-}
-
-#disciplina-02 a {
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 40px;
-    text-decoration: none;
-    color: #FFF9E8;
-    font-weight: bold;
-}
-
-#disciplinas-inicio section {
-    transition: 1000ms;
-}
-
-#disciplinas-inicio section:hover {
-    transform: translateX(-20px);
-}
 
 h2 {
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
 }
 
-#disciplinas {
+#foco1 {
     padding: 100px 40px;
     background-color: #FBF0D2;
     display: flex;
@@ -176,7 +123,7 @@ h2 {
     gap: 40px;
 }
 
-#disciplinas-row {
+#foco1-row {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -184,7 +131,7 @@ h2 {
     gap: 20px;
 }
 
-.disciplina {
+.foco1 {
     display: flex;
     flex-direction: column;
     width: 50%;
@@ -200,11 +147,11 @@ h3 {
     font-size: 30px;
 }
 
-.disciplina p, #outras-disciplinas p {
+.foco1 a {
     margin-bottom: 30px;
 }
 
-.disciplina a, #outras-disciplinas a {
+.foco1 a {
     padding: 10px 15px;
     background-color: #223A70;
     color: #fef2f0;
@@ -213,26 +160,12 @@ h3 {
     transition: 500ms;
 }
 
-.disciplina a:hover, #outras-disciplinas a:hover {
+.foco1 a:hover {
     scale: 1.05;
 }
 
-#outras-disciplinas a:hover {
-    scale: 1.025;
-}
 
-#outras-disciplinas {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    padding: 40px;
-    background-color: #FFF9E8;
-    border: solid 1px #E4D4A8;
-    border-radius: 20px;
-    line-height: 2;
-}
-
-#noticias {
+#foco2 {
     background-color: #223A70;
     color: #FBF0D2;
     padding: 100px 40px;
@@ -240,10 +173,11 @@ h3 {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: 40px;
+    gap:40px;
+
 }
 
-#noticias-row {
+#foco2-row {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -251,10 +185,10 @@ h3 {
     gap: 20px;
 }
 
-.noticia {
+.foco2 {
     display: flex;
     flex-direction: column;
-    width: 40%;
+    width: 50%;
     padding: 20px;
     background-color: #FFF9E8;
     color: #000633;
@@ -262,11 +196,11 @@ h3 {
     line-height: 2;  
 }
 
-.noticia p {
+.foco2 p {
     margin-bottom: 20px;
 }
 
-.noticia a {
+.foco2 a {
     padding: 10px 15px;
     background-color: #0D1B42;
     color: #FBF0D2;
@@ -275,60 +209,8 @@ h3 {
     transition: 500ms;
 }
 
-.noticia a:hover {
+.foco2 a:hover {
     scale: 1.05;
-}
-
-#acessar-noticias a {
-    color: #FBF0D2;
-    text-decoration: none;
-}
-
-#acessar-noticias a:hover, #acessar-disciplinas a:hover {
-    border-bottom: solid;
-    border-width: 1.5px;
-}
-
-#conteudo {
-    background-color: #FBF0D2;
-    padding: 100px 40px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 40px;
-}
-
-#conteudos {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 100%;
-    gap: 20px;
-}
-
-.conteudo {
-    width: 50%;
-    padding: 40px;
-    background-color: #FFF9E8;
-    border: solid 1px #E4D4A8;
-    border-radius: 20px;
-    line-height: 2;
-}
-
-#conteudos article {
-    display: flex;
-    flex-direction: column;
-    transition: 500ms;
-}
-
-#conteudos article:hover {
-    scale: 1.05;
-}
-
-#acessar-disciplinas a {
-    color: #000633;
-    text-decoration: none;
 }
 
 footer {
