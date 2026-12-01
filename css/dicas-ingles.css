@@ -63,6 +63,32 @@ header {
 #introducao {
     width: 100%;
 }
+#introducao p {
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+#introducao a {
+    padding: 10px 15px;
+    background-color: #FAEFD1;
+    color: #0D1B42;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 500ms;
+}
+
+#introducao a:hover {
+    scale: 1.05;
+}
+
+#exemplo-introducao {
+    width: 80%;
+    line-height: 2;
+    background-color: #FFF9E8;
+    color: #000633;
+    padding: 20px 40px;
+    border-radius: 20px;
+}
 
 #letras-pequenas {
     text-transform: uppercase;
