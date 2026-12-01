@@ -9,6 +9,10 @@ body {
     color: #000633;
 }
 
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
 header {
     padding: 20px 40px;
     display: flex;
@@ -48,6 +52,60 @@ header {
     border-width: 2px;
 }
 
+.emprego {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+#resumo {
+    background-color: #0D1B3E;
+    color: #FAEED3;
+    padding: 20px;
+}
+
+#bloquinhos {
+    display:flex ;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bloquinho {
+    background-color: #FDF6E3;
+    color: #0D1B3E;
+    border: 1.5px solid #EAD9AA;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+sup {
+    text-transform: uppercase;
+    font-size: 13.5px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    font-weight: 550;
+}
+
+#mercado {
+    background-color: #FDF6E3;
+}
+
+#atuacao {
+    background-color: #213A6F;
+    color: FAEED3;
+}
+
+.textinho {
+    color: #FAEED3;
+}
+
+.areas {
+    border: 1px solid #EAD9AA;
+    border-radius: 8px;
+    color: #FAEED3 ;
+    width: 15%;
+}
 footer {
     padding: 20px 40px;
     display: flex;
