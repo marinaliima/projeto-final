@@ -9,6 +9,12 @@ body {
     color: #000633;
 }
 
+h1,
+h2,
+h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
 header {
     padding: 20px 40px;
     display: flex;
@@ -46,6 +52,229 @@ header {
 #sinal {
     border-bottom: solid;
     border-width: 2px;
+}
+
+#resumo {
+    background-color: #0D1B3E;
+    color: #FAEED3;
+    padding: 30px;
+}
+
+#bloquinhos {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bloquinho {
+    background-color: #FDF6E3;
+    color: #0D1B3E;
+    border: 1.5px solid #EAD9AA;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+sup {
+    text-transform: uppercase;
+    font-size: 13.5px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    font-weight: 550;
+}
+
+#mercado {
+    background-color: #FDF6E3;
+    padding: 30px;
+    color: #0D1B3E;
+}
+
+
+#atuacao {
+    background-color: #213A6F;
+    color: #FAEED3;
+    padding: 30px;
+
+}
+
+.textinho {
+    color: #FAEED3;
+}
+
+.areas {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 20px;
+}
+
+.area {
+    padding: 10px 15px;
+    border: solid 2px #FAEFD1;
+    color: #FAEFD1;
+    border-radius: 100px;
+}
+
+.tituloE {
+    font-size: 32px;
+    margin-top: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    background-color: #213A6F;
+    color: #FAEED3;
+    padding-left: 1px;
+}
+
+#etapas {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background-color: #213A6F;
+    padding: 30px;
+}
+
+.etapa {
+    background-color: #FDF6E3;
+    color: #000633;
+    border: 1px solid #EAD9AA;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.titulo {
+    font-size: 32px;
+    margin-top: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+#dicas {
+    background-color: #FAEED3;
+    color: #0D1B3E;
+    display: flex;
+    gap: 20%;
+    padding: 55px;
+}
+
+#comparar {
+    background-color: #FAEED3;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.interacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    background: #020A2E;
+    color: #FAEED3;
+    border-radius: 20px;
+    width: 70%;
+}
+
+.botao {
+    padding: 20px;
+    background: #FAEED3;
+    color: #020A2E;
+    border-radius: 12px;
+    font-weight: 649;
+    text-decoration: none;
+}
+
+.logo {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.sobretitulo {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #213A6F;
+}
+
+.titulo h2 {
+    margin-bottom: 18px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 36px;
+}
+
+#empregos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+}
+
+.emprego {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    text-align: left;
+    width: 75%;
+    gap: 24px;
+    padding: 30px;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    background-color: #FDF6E3;
+    border: 1.5px solid #EAD9AA;
+    border-radius: 16px;
+}
+
+.numero {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    color: #213A6F;
+    width: 8%;
+}
+
+.descricao h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+}
+
+.descricao p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.maiusculo {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.valor {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #213A6F;
+}
+
+.descricao {
+    width: 50%;
+}
+
+.salario {
+    width: 28%;
+}
+
+#dicas h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#dicas li {
+    font-size: 20px;
+    line-height: 1.5;
 }
 
 footer {
