@@ -6,8 +6,8 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: #000633;
-    background-color: #FBF0D2;
+    color: #FBF0D2;
+    background-color: #0D1B42;
 }
 
 header {
@@ -52,6 +52,18 @@ header {
 h2 {
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 70px;
+    margin-bottom: 40px;
+
+}
+
+#intruducao {
+    padding: 40px;
 }
 
 .disciplinas-row {
@@ -71,23 +83,24 @@ h2 {
     border-radius: 20px;
     line-height: 2;
     align-items: center;
-    
+
 }
 
 h3 {
     font-family: 'Times New Roman', Times, serif;
     font-size: 30px;
     text-align: center;
+    margin-top: 15px;
 }
 
 
 
 .disciplina a {
-    padding: 15px;
-    background-color: #223A70;
-    color: #fef2f0;
+    padding: 5px 10px;
+    background-color: #fef2f0;
+    color: #223A70;
     border-radius: 40px;
-    text-decoration: none; 
+    text-decoration: none;
     transition: 500ms;
     text-align: center;
 }
@@ -107,7 +120,7 @@ h3 {
 }
 
 .disciplina h3 {
-    color:#000633;
+    color:#FBF0D2;
 }
 
 footer {
