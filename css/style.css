@@ -75,6 +75,10 @@ h1 {
     padding: 10px 0px;
 }
 
+#introducao p {
+    line-height: 1.75;
+}
+
 #botoes {
     margin-top: 20px;
     display: flex;
@@ -198,6 +202,7 @@ h2 {
 h3 {
     font-family: 'Times New Roman', Times, serif;
     font-size: 30px;
+    line-height: 1.5;
 }
 
 .disciplina p, #outras-disciplinas p {
@@ -273,6 +278,7 @@ h3 {
     border-radius: 10px;
     text-decoration: none;
     transition: 500ms;
+    margin-top: auto;
 }
 
 .noticia a:hover {
