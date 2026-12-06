@@ -48,6 +48,390 @@ header {
     border-width: 2px;
 }
 
+#inicio {
+    padding: 70px;
+    background-color: #0D1B42;
+    color: #FBF0D2;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+}
+
+#introducao {
+    width: 50%;
+}
+
+#introducao p {
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+#introducao a {
+    padding: 10px 15px;
+    background-color: #FAEFD1;
+    color: #0D1B42;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 500ms;
+}
+
+#exemplo-introducao {
+    width: 50%;
+    background-color: #FFF9E8;
+    color: #000633;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+#exemplo-introducao p, hr {
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+#letras-pequenas {
+    text-transform: uppercase;
+    font-size: small;
+    font-weight: 600;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 80px;
+    padding: 10px 0px;
+}
+
+#botoes {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+#botoes a {
+    transition: 500ms;
+}
+
+#botoes a:hover {
+    scale: 1.05;
+}
+
+#botao-1 {
+    padding: 10px 15px;
+    background-color: #FAEFD1;
+    color: #0D1B42;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+#botao-2 {
+    padding: 10px 15px;
+    border: solid 2px #fef2f0;
+    color: #fef2f0;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+#tecnicas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+}
+
+#tecnicas h3, li {
+    color: #000633;
+    margin-bottom: 25px;
+}
+
+.pratica-texto {
+    color: #000633;
+    margin-bottom: 25px;
+}
+
+small.pratica-texto {
+    color: #000633;
+    margin-top: 25px;
+}
+
+#foco1 {
+    padding: 40px;
+    background-color: #FBF0D2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+
+.foco {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 40px;
+    background-color: #FFF9E8;
+    border: solid 1px #E4D4A8;
+    border-radius: 20px;
+    line-height: 2;
+}
+
+.dica {
+    background-color: #FAEFD1;
+    color:#000633;
+    padding: 20px;
+    border-left: solid 5px #223A70;
+    margin-top: 20px;
+}
+
+.pratica-texto {
+    color: #000633;
+    margin-bottom: 25px;
+
+}
+
+h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+#foco2 {
+    background-color: #223A70;
+    color: #FBF0D2;
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    line-height: 2;
+}
+
+.praticas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+}
+
+.pratica {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 35px;
+    background-color: #FFF9E8;
+    color: #000633;
+    border-radius: 20px;
+    line-height: 2;
+}
+
+hr {
+   border: solid 0.8px #f1daad; 
+   width: 100%;
+}
+
+
+#videos {
+    background-color: #0D1B42;
+    color: #FAEFD1;
+    padding: 50px;
+    margin: 35px;
+    line-height: 2;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 50px;
+    width: 100%;
+    gap: 20px;
+}
+
+#enem {
+    background-color: #223A70;
+    padding: 20px;
+    border-radius: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link-externo {
+    background-color: #FAEFD1;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+
+.link-externo a {
+    text-decoration: none;
+    color: #0D1B42;
+    font-weight: 600;
+}
+
+.link-externo-filme {
+    background-color: #223A70;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    width: 25%;
+    margin-top: 25px;
+}
+
+.link-externo-filme a {
+    display: flex;
+    text-align: center;
+    text-decoration: none;
+    color: #FAEFD1;
+    font-weight: 600;
+}
+
+.link-externo-exemplo {
+    background-color: #223A70;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    width: 55%;
+    margin-top: 25px;
+}
+
+.link-externo-exemplo a {
+    display: flex;
+    text-align: center;
+    text-decoration: none;
+    color: #FAEFD1;
+    font-weight: 600;
+}
+
+
+.azul {
+    background-color: #a9b8db;
+}
+
+.amarelo {
+    background-color: #fffd91;
+}
+
+
+.iniciante {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 30px;
+    background-color: #ffffff;
+    color: #000633;
+    border-radius: 20px;
+    margin-top: 55px;
+}
+
+.intermediario {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 30px;
+    background-color: #ffffff;
+    color: #000633;
+    border-radius: 20px;
+}
+
+.fluente {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 30px;
+    background-color: #ffffff;
+    color: #000633;
+    border-radius: 20px;
+}
+
+.titulo {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.nivel {
+    padding: 11px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    background-color: #B9C8EE;;
+}
+
+.filme {
+    width: 31%;
+    padding: 18px;
+    background-color: #FBF0D2;
+    border: 1px solid #E4D4A8;
+    border-radius: 16px;
+    line-height: 30px;
+}
+
+.imagem {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.filme h4 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 21px;
+}
+
+.filme p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+#legenda {
+    background-color: #000633;
+    width: 100%;
+    border-radius: 30px;
+    padding: 45px;
+    
+}
+
+ #legenda li{
+    margin-top: 30px;
+    color: #FAEFD1;
+    font-size: 16.5px;
+    margin-left: 40px;
+}
+
 footer {
     padding: 20px 40px;
     display: flex;

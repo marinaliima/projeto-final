@@ -47,17 +47,17 @@ header {
     border-bottom: solid;
     border-width: 2px;
 }
+
 h1 {
     font-family: 'Times New Roman', Times, serif;
     font-size: 80px;
     padding: 10px 0px;
 }
 
-
 #noticias {
     background-color: #223A70;
     color: #FBF0D2;
-    padding: 100px 40px;
+    padding: 80px 40px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -75,12 +75,20 @@ h1 {
 }
 
 .noticia {
+    display: flex;
+    flex-direction: column;
     width: 32%;
     padding: 20px;
     background-color: #FFF9E8;
     color: #000633;
     border-radius: 20px;
     line-height: 2;  
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    line-height: 1.5;
 }
 
 .noticia p {
@@ -94,6 +102,7 @@ h1 {
     border-radius: 10px;
     text-decoration: none;
     transition: 500ms;
+    margin-top: auto;
 }
 
 .noticia a:hover {
