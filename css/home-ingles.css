@@ -70,12 +70,13 @@ h1 {
     align-items: center;
     gap: 80px;
     justify-content: space-between;
+    width: 100%;
 }
 
 #introducao {
     display: flex;
     flex-direction: column;
-    width: 100%;
+    width: 50%;
 }
 
 #introducao p {
@@ -112,7 +113,7 @@ h1 {
 }
 
 #exemplo-introducao {
-    width: 80%;
+    width: 45%;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -130,7 +131,7 @@ h1 {
 }
 
 #exemplo-1 {
-    padding: 40px;
+    padding: 30px 40px;
     background-color: #FFF9E8;
     color: #000633;
     border-radius: 20px;
@@ -140,7 +141,7 @@ h1 {
 }
 
 #exemplo-2 {
-    padding: 40px;
+    padding: 30px 40px;
     background-color: #223A70;
     color: #FBF0D2;
     border-radius: 20px;
@@ -150,7 +151,7 @@ h1 {
 }
 
 #exemplo-3 {
-    padding: 40px;
+    padding: 30px 40px;
     background-color: #E4D4A8;
     color: #000633;
     border-radius: 20px;
