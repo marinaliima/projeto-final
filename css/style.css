@@ -125,6 +125,7 @@ h1 {
     border-radius: 20px;
     color: #000633;
     margin-right: 80px;
+    text-decoration: none;
 }
 
 #disciplina-02 {
@@ -133,6 +134,7 @@ h1 {
     border-radius: 20px;
     color: #FFF9E8;
     margin-left: 80px;
+    text-decoration: none;
 }
 
 #pequeno {
@@ -141,7 +143,7 @@ h1 {
     font-size: small;
 }
 
-#disciplina-01 a {
+#disciplina-01 span {
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
     text-decoration: none;
@@ -149,7 +151,7 @@ h1 {
     font-weight: bold;
 }
 
-#disciplina-02 a {
+#disciplina-02 span {
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
     text-decoration: none;
@@ -157,11 +159,11 @@ h1 {
     font-weight: bold;
 }
 
-#disciplinas-inicio section {
+#disciplinas-inicio a {
     transition: 1000ms;
 }
 
-#disciplinas-inicio section:hover {
+#disciplinas-inicio a:hover {
     transform: translateX(-20px);
 }
 
@@ -197,6 +199,7 @@ h2 {
     border: solid 1px #E4D4A8;
     border-radius: 20px;
     line-height: 2;
+    justify-content: flex-end;
 }
 
 h3 {
