@@ -214,6 +214,7 @@ h3 {
     justify-content: center;
     align-items: flex-start;
     gap: 40px;
+    line-height: 2;
 }
 
 .praticas {
@@ -236,7 +237,8 @@ h3 {
 }
 
 hr {
-   border: solid 1px #1b2942; 
+   border: solid 0.8px #f1daad; 
+   width: 100%;
 }
 
 
@@ -282,12 +284,46 @@ hr {
     text-decoration: none;
 }
 
+
 .link-externo a {
     text-decoration: none;
     color: #0D1B42;
     font-weight: 600;
 }
 
+.link-externo-filme {
+    background-color: #223A70;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    width: 25%;
+    margin-top: 25px;
+}
+
+.link-externo-filme a {
+    display: flex;
+    text-align: center;
+    text-decoration: none;
+    color: #FAEFD1;
+    font-weight: 600;
+}
+
+.link-externo-exemplo {
+    background-color: #223A70;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    width: 55%;
+    margin-top: 25px;
+}
+
+.link-externo-exemplo a {
+    display: flex;
+    text-align: center;
+    text-decoration: none;
+    color: #FAEFD1;
+    font-weight: 600;
+}
 
 
 .azul {
@@ -297,6 +333,7 @@ hr {
 .amarelo {
     background-color: #fffd91;
 }
+
 
 .iniciante {
     display: flex;
@@ -308,6 +345,7 @@ hr {
     background-color: #ffffff;
     color: #000633;
     border-radius: 20px;
+    margin-top: 55px;
 }
 
 .intermediario {
@@ -357,6 +395,7 @@ hr {
     background-color: #FBF0D2;
     border: 1px solid #E4D4A8;
     border-radius: 16px;
+    line-height: 30px;
 }
 
 .imagem {
@@ -376,6 +415,21 @@ hr {
     font-size: 15px;
     line-height: 1.5;
     margin-bottom: 8px;
+}
+
+#legenda {
+    background-color: #000633;
+    width: 100%;
+    border-radius: 30px;
+    padding: 45px;
+    
+}
+
+ #legenda li{
+    margin-top: 30px;
+    color: #FAEFD1;
+    font-size: 16.5px;
+    margin-left: 40px;
 }
 
 footer {
