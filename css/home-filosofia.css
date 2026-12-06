@@ -51,6 +51,7 @@ header {
 .letras-pequenas {
     text-transform: uppercase;
     font-size: small;
+    font-weight: 550;
 }
 
 
