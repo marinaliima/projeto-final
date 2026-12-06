@@ -57,7 +57,7 @@ h1 {
 #noticias {
     background-color: #223A70;
     color: #FBF0D2;
-    padding: 100px 40px;
+    padding: 80px 40px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -70,7 +70,7 @@ h1 {
     flex-direction: row;
     justify-content: center;
     width: 100%;
-    gap: 30px;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
