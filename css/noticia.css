@@ -7,7 +7,6 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #000633;
-    background-color: #FAEFD1;
 }
 
 header {
@@ -18,7 +17,6 @@ header {
     background-color: #000633;
     color: #FAEFD1;
     align-items: center;
-    border-bottom: solid 1px #223A70;
 }
 
 .logo {
@@ -41,6 +39,11 @@ header {
 
 .menu a:hover {
     color: #455a8b;
+    border-bottom: solid;
+    border-width: 2px;
+}
+
+#sinal {
     border-bottom: solid;
     border-width: 2px;
 }
