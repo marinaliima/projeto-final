@@ -126,6 +126,7 @@ sup {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-between;
+    overflow-x: hidden;
 }
 
 .foto {
@@ -134,6 +135,12 @@ sup {
     border-radius: 12px;
     padding: 12px;
     width: 15%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
 }
 
 .foto img {
@@ -144,6 +151,7 @@ sup {
     margin-bottom: 12px;
     aspect-ratio: 1 / 1;
 }
+
 
 .foto h2 {
     font-size: 18px;
@@ -156,6 +164,7 @@ sup {
     flex-direction: row;
     align-items: center;
     gap: 40px;
+    transition: transform 0.3s ease;
 }
 
 #proposito h2{
@@ -177,6 +186,7 @@ sup {
 
 #proposito a:hover {
     background-color: #223A70;
+    transform: scale(1.05)
 }
 
 footer {
