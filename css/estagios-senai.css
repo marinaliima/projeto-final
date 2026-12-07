@@ -9,6 +9,22 @@ body {
     color: #000633;
 }
 
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 80px;
+    padding: 10px 0px;
+} 
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+} 
+
+h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+} 
+
 header {
     padding: 20px 40px;
     display: flex;
@@ -46,6 +62,289 @@ header {
 #sinal {
     border-bottom: solid;
     border-width: 2px;
+}
+
+#resumo {
+    background-color: #0D1B3E;
+    color: #FAEED3;
+    padding: 100px 40px;
+}
+
+#botoes-busca {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+}
+
+.botao-busca {
+    padding: 10px 15px;
+    border: solid 2px #FAEFD1;
+    color: #FAEFD1;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: 500ms;
+}
+
+.botao-busca:hover {
+    scale: 1.05;
+    color: #0D1B42;
+    background-color: #FBF0D2;
+}
+
+sup {
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 550;
+}
+
+#por-curso {
+    background-color: #FBF0D2;
+    padding: 80px 40px;
+    color: #0D1B3E;
+}
+
+#por-curso-intro h2 {
+    margin-bottom: 20px;
+}
+
+#por-curso-intro p {
+    width: 50%;
+}
+
+#como-conseguir {
+    background-color: #213A6F;
+    color: #FAEED3;
+    padding: 80px 40px;
+
+}
+
+.textinho {
+    color: #FAEED3;
+}
+
+#documentos {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.area {
+    padding: 10px 15px;
+    border: solid 2px #FAEFD1;
+    color: #FAEFD1;
+    border-radius: 100px;
+}
+
+.tituloE {
+    font-size: 32px;
+    margin-top: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    background-color: #213A6F;
+    color: #FAEED3;
+    padding-left: 1px;
+}
+
+#etapas {
+    display: flex;
+    gap: 15px;
+    padding-top: 20px;
+    background-color: #213A6F;
+}
+
+.etapa {
+    background-color: #FDF6E3;
+    color: #000633;
+    border: 1px solid #EAD9AA;
+    border-radius: 15px;
+    padding: 20px;
+    width: 25%;
+    margin-bottom: 40px;
+}
+
+#textinho-docs {
+    color: #E4D4A8;
+}
+
+.titulo {
+    font-size: 32px;
+    margin-top: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+#curiosidades {
+    background-color: #FAEED3;
+    color: #0D1B3E;
+    display: flex;
+    padding: 80px 40px;
+    gap: 5%;
+    width: 100%;
+}
+
+#curiosidades h2 {
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+#curiosidades article {
+    width: 45%;
+}
+
+#curiosidades li {
+    width: 100%;
+    margin-left: 40px;
+    font-size: 20px;
+    line-height: 1.75;
+}
+
+#primeira-vaga {
+    background-color: #FAEED3;
+    padding: 40px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.interacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    background-color: #0D1B3E;
+    color: #FAEED3;
+    border-radius: 20px;
+    width: 100%;
+}
+
+.interacao p {
+    margin-top: 10px;
+}
+
+.botao {
+    padding: 20px;
+    background: #FAEED3;
+    color: #020A2E;
+    border-radius: 10px;
+    font-weight: 550;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    transition: 500ms;
+}
+
+.interacao a:hover {
+    scale: 1.05;
+}
+
+.sobretitulo {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #213A6F;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 550;
+}
+
+#estagios {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 40px;
+    justify-content: space-evenly;
+}
+
+.estagio {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 48%;
+    gap: 40px;
+    padding: 30px;
+    background-color: #FDF6E3;
+    border: 1.5px solid #EAD9AA;
+    border-radius: 20px;
+}
+
+.estagio section {
+    width: 100%;
+}
+
+.numero {
+    font-family: "Times New Roman", serif;
+    font-size: 30px;
+    color: #213A6F;
+    font-weight: bold;
+}
+
+.descricao h3 {
+    font-family: "Times New Roman", serif;
+    font-size: 25px;
+}
+
+.descricao p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.pagamento {
+    margin-top: 15px;
+}
+
+.valor {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 550;
+    color: #213A6F;
+}
+
+.descricao {
+    width: 50%;
+}
+
+#onde-atua {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+    width: fit-content;
+}
+
+.onde-atua {
+    padding: 10px 15px;
+    border: solid 2px #000633;
+    color: #000633;
+    border-radius: 100px;
+    text-decoration: none;
+}
+
+#apos-estagio {
+    padding: 0px 40px;
+    background-color: #FAEED3;
+}
+
+#oportunidades {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.oportunidade {
+    width: 40%;
+    padding: 40px;
+    background-color: #FFF9E8;
+    border: 1.5px solid #EAD9AA;
+    border-radius: 15px;
 }
 
 footer {
