@@ -247,6 +247,8 @@ h3 {
     align-items: center;
 }
 
+
+
 #escola {
     background-color: #0D1B42;
     color: #FBF0D2;
@@ -272,7 +274,13 @@ h3 {
     text-decoration: none;
     color: #0D1B42;
     font-weight: 600;
+    transition: 300ms;
 }
+
+.link-externo a:hover {
+    transform: scale(1.05)
+}
+
 
 #botoes {
     margin-top: 20px;
