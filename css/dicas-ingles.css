@@ -86,7 +86,8 @@ header {
     border-radius: 20px;
 }
 
-#exemplo-introducao p, hr {
+#exemplo-introducao p,
+hr {
     margin-bottom: 15px;
     margin-top: 20px;
 }
@@ -149,7 +150,8 @@ h2 {
     gap: 20px;
 }
 
-#tecnicas h3, li {
+#tecnicas h3,
+li {
     color: #000633;
     margin-bottom: 25px;
 }
@@ -188,7 +190,7 @@ small.pratica-texto {
 
 .dica {
     background-color: #FAEFD1;
-    color:#000633;
+    color: #000633;
     padding: 20px;
     border-left: solid 5px #223A70;
     margin-top: 20px;
@@ -237,8 +239,8 @@ h3 {
 }
 
 hr {
-   border: solid 0.8px #f1daad; 
-   width: 100%;
+    border: solid 0.8px #f1daad;
+    width: 100%;
 }
 
 
@@ -279,16 +281,22 @@ hr {
 
 .link-externo {
     background-color: #FAEFD1;
+    color: #0D1B42;
     padding: 15px;
     border-radius: 10px;
     text-decoration: none;
-}
+    font-weight: 600;
+    transition: transform 0.3s ease;
 
+}
 
 .link-externo a {
     text-decoration: none;
-    color: #0D1B42;
-    font-weight: 600;
+    transition: 300ms;
+}
+
+.link-externo:hover {
+    transform: scale(1.05);
 }
 
 .link-externo-filme {
@@ -296,8 +304,10 @@ hr {
     padding: 15px;
     border-radius: 10px;
     text-decoration: none;
-    width: 25%;
+    width: 35%;
     margin-top: 25px;
+    transition: transform 0.3s ease;
+
 }
 
 .link-externo-filme a {
@@ -306,6 +316,11 @@ hr {
     text-decoration: none;
     color: #FAEFD1;
     font-weight: 600;
+    transition: 500ms;
+}
+
+.link-externo-filme:hover {
+    transform: scale(1.05)
 }
 
 .link-externo-exemplo {
@@ -313,8 +328,10 @@ hr {
     padding: 15px;
     border-radius: 10px;
     text-decoration: none;
-    width: 55%;
+    width: 90%;
     margin-top: 25px;
+    transition: transform 0.3s ease;
+
 }
 
 .link-externo-exemplo a {
@@ -323,6 +340,11 @@ hr {
     text-decoration: none;
     color: #FAEFD1;
     font-weight: 600;
+    transition: 500ms;
+}
+
+.link-externo-exemplo:hover {
+    transform: scale(1.02);
 }
 
 
@@ -386,7 +408,8 @@ hr {
     border-radius: 999px;
     font-weight: 600;
     font-size: 15px;
-    background-color: #B9C8EE;;
+    background-color: #B9C8EE;
+    ;
 }
 
 .filme {
@@ -422,10 +445,10 @@ hr {
     width: 100%;
     border-radius: 30px;
     padding: 45px;
-    
+
 }
 
- #legenda li{
+#legenda li {
     margin-top: 30px;
     color: #FAEFD1;
     font-size: 16.5px;
